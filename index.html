@@ -1,350 +1,303 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Diego &amp; Amy | Nuestros 9 meses</title>
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Nuestra historia, Diego &amp; Amy.">
-<meta property="og:title" content="Diego &amp; Amy | Nuestros 9 meses">
-<meta property="og:description" content="Una historia que todavía se está escribiendo.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#14090d">
+<meta property="og:title" content="Diego &amp; Amy | Nuestros 9 meses"><meta property="og:description" content="9 meses juntos.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235a1226'/%3E%3Ctext x='32' y='41' font-size='24' text-anchor='middle' fill='%23e8d3a8' font-family='Georgia' font-style='italic'%3ED%26A%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500&family=La+Belle+Aurore&display=swap" rel="stylesheet">
 <style>
-:root{--noche:#14090d;--bordo:#5a1226;--rosa:#d9a9a8;--crema:#f3e6d8;--champ:#d8bf93;--perla:#fbf6f0;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+:root{--noche:#14090d;--bordo:#5a1226;--rosa:#d9a9a8;--crema:#f3e6d8;--champ:#d8bf93;--perla:#fbf6f0;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Hanken Grotesk',system-ui,sans-serif;--mano:'La Belle Aurore','Brush Script MT',cursive}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--noche);color:var(--crema);overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.1}
+body{font:17px/1.65 var(--sans);background:var(--noche);color:var(--crema);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1;letter-spacing:-.015em}
 button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
 :focus-visible{outline:2px solid var(--champ);outline-offset:3px}
 img{max-width:100%;display:block}
-#prog{position:fixed;top:0;left:0;height:2px;background:var(--champ);width:0;z-index:50}
-/* Intro */
-#intro{position:fixed;inset:0;z-index:60;background:var(--noche);display:grid;place-items:center;text-align:center;padding:2rem;transition:opacity 1.4s,filter 1.4s,transform 1.4s}
-#intro.fuera{opacity:0;filter:blur(18px);transform:scale(1.15);pointer-events:none}
-#intro p{font-family:var(--serif);font-size:clamp(1.5rem,5.5vw,3rem);font-weight:300;position:absolute;left:1.5rem;right:1.5rem;opacity:0;filter:blur(14px);transition:opacity 1.6s,filter 1.6s;letter-spacing:.01em}
-#intro p.on{opacity:1;filter:blur(0)}
-#intro p.big{font-size:clamp(2.6rem,11vw,6rem);font-style:italic}
-#intro small{display:block;font-family:var(--sans);font-size:1rem;margin-top:1rem;color:var(--champ);font-style:normal;letter-spacing:.08em}
-.btn{padding:1rem 2rem;border:1px solid var(--champ);color:var(--champ);border-radius:99px;transition:.4s;min-height:48px}
+::selection{background:var(--champ);color:var(--noche)}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;background-image:url(data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27160%27%20height=%27160%27%3E%3Cfilter%20id=%27n%27%3E%3CfeTurbulence%20type=%27fractalNoise%27%20baseFrequency=%27.9%27%20numOctaves=%272%27/%3E%3C/filter%3E%3Crect%20width=%27160%27%20height=%27160%27%20filter=%27url(%23n)%27/%3E%3C/svg%3E)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--champ);width:0;z-index:80}
+.btn{font-weight:500;letter-spacing:.04em;padding:1rem 2rem;border:1px solid var(--champ);color:var(--champ);border-radius:99px;transition:.3s;min-height:50px;background:#14090d66}
 .btn:hover{background:var(--champ);color:var(--noche)}
-#entrar{position:absolute;bottom:12vh;opacity:0;pointer-events:none;transition:opacity 1.5s}
+.mano{font-family:var(--mano)}
+/* intro */
+#intro{position:fixed;inset:0;z-index:70;background:radial-gradient(ellipse at 50% 40%,#3a0f1d,var(--noche) 70%);display:grid;place-items:center;text-align:center;padding:1.5rem;transition:opacity .9s,filter .9s,transform .9s;cursor:pointer}
+#intro.fuera{opacity:0;filter:blur(14px);transform:scale(1.1);pointer-events:none}
+#intro .t{position:absolute;left:1.5rem;right:1.5rem;opacity:0;filter:blur(10px);transition:opacity .9s,filter .9s}
+#intro .t.on{opacity:1;filter:none}
+#i1{font:italic 500 clamp(2.2rem,8vw,4.2rem)/1.1 var(--serif)}
+#i2 b{display:block;font:500 clamp(4rem,17vw,9rem)/.9 var(--serif)}
+#i2 span{display:block;font:1.8rem var(--mano);color:var(--champ);margin-top:1rem}
+#entrar{position:absolute;bottom:11vh;opacity:0;pointer-events:none;transition:opacity .8s}
 #entrar.on{opacity:1;pointer-events:auto}
-main{opacity:0;transition:opacity 1.5s}
-main.on{opacity:1}
-section{padding:12vh 1.5rem;position:relative}
-.wrap{max-width:960px;margin:0 auto}
-/* Hero */
-#hero{min-height:100svh;display:grid;align-items:center;background:radial-gradient(ellipse at 70% 20%,#3a0f1d,var(--noche) 70%)}
-#hero .wrap{display:grid;gap:2.5rem;justify-items:center;text-align:center}
-.foto-hero{width:min(78vw,340px);aspect-ratio:4/5;border-radius:180px 180px 12px 12px;overflow:hidden;box-shadow:0 30px 80px #000a,0 0 0 8px #ffffff0d;transition:transform .2s;will-change:transform}
-.foto-hero img{width:100%;height:100%;object-fit:cover}
-#hero h1{font-size:clamp(2.2rem,7vw,4.6rem)}
-#hero h1 em{display:block;color:var(--rosa);font-size:.6em;margin-top:.6rem}
-.nombres{color:var(--champ);letter-spacing:.2em;font-size:.85rem}
-#contador{display:flex;gap:1.1rem;justify-content:center;flex-wrap:wrap}
-#contador div{min-width:64px}
-#contador b{display:block;font-family:var(--serif);font-weight:300;font-size:2rem;font-variant-numeric:tabular-nums}
-#contador span{font-size:.72rem;color:var(--rosa)}
-.scroll{width:1px;height:56px;background:linear-gradient(var(--champ),transparent);animation:cae 2s infinite}
+main{opacity:0;transition:opacity .8s}main.on{opacity:1}
+section{position:relative}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.5rem}
+h2.t2{font-size:clamp(2.8rem,9vw,5rem);margin-bottom:2.5rem}
+/* hero */
+#hero{min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+#hero .bg{position:absolute;inset:-4%;background:var(--noche) center/cover;animation:kb 20s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{to{transform:scale(1.1) translate(-1.5%,-1%)}}
+#hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#14090d55,transparent 30%,#14090dcc 75%,var(--noche))}
+#hero .wrap{position:relative;z-index:2;padding-bottom:9vh;width:100%}
+.nombres{font:2rem var(--mano);color:var(--champ)}
+#hero h1{font-size:clamp(3.6rem,15vw,9.5rem);margin:.3rem 0 .8rem}
+#hero h1 em{font-weight:500;color:var(--rosa)}
+#fraseHero{max-width:34ch;opacity:.9;margin-bottom:1.6rem}
+#contador{display:flex;gap:1.4rem;flex-wrap:wrap}
+#contador b{display:block;font:500 2.6rem/1 var(--serif);font-variant-numeric:tabular-nums}
+#contador span{font-size:.8rem;color:var(--rosa)}
+.scroll{position:absolute;right:1.5rem;bottom:2rem;width:1px;height:60px;background:linear-gradient(var(--champ),transparent);z-index:2;animation:cae 2s infinite}
 @keyframes cae{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-/* Timeline */
-#historia{background:var(--crema);color:#3b1a22}
-#historia h2,#celu h2,#camara h2{font-size:clamp(2rem,6vw,3.6rem);margin-bottom:3rem}
-.hito{display:grid;gap:1.2rem;padding:3rem 0 3rem 1.6rem;border-left:1px solid #5a122655;position:relative;opacity:0;transform:translateX(-24px);transition:1s}
+/* historia */
+#historia{background:var(--crema);color:#3b1a22;padding:12vh 0}
+.hito{display:grid;gap:1.4rem;padding:2.6rem 0;position:relative;opacity:0;transform:translateY(30px);transition:.9s}
 .hito.v{opacity:1;transform:none}
-.hito::before{content:"";position:absolute;left:-5px;top:3.4rem;width:9px;height:9px;border-radius:50%;background:var(--bordo)}
-.hito time{font-family:var(--serif);font-style:italic;color:var(--bordo)}
-.hito h3{font-size:1.7rem}
-.hito .f{aspect-ratio:3/2;border-radius:6px;overflow:hidden;box-shadow:0 14px 40px #5a122633}
-.hito:nth-child(even) .f{transform:rotate(1.2deg)}
-.hito .f img{width:100%;height:100%;object-fit:cover}
-@media(min-width:760px){.hito{grid-template-columns:1fr 1fr;align-items:center;gap:3rem}.hito:nth-child(even) .f{order:-1}}
-/* Celular */
-#celu{background:linear-gradient(var(--crema),#e8c9c6 40%,var(--rosa));color:#3b1a22;text-align:center;perspective:1400px}
-.cel{width:min(86vw,320px);height:min(78svh,640px);margin:0 auto;border-radius:44px;background:#0d0709;padding:11px;box-shadow:0 40px 90px #5a122688,inset 0 0 0 2px #ffffff22,inset 0 0 12px #fff3;transform:rotateY(-24deg) rotateX(8deg);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.hito time{font:1.6rem var(--mano);color:var(--bordo)}
+.hito h3{font-size:clamp(2.2rem,6vw,3.2rem);margin:.2rem 0 .7rem}
+.hito p{max-width:40ch}
+.hito .f{aspect-ratio:4/5;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px #5a122640;max-width:420px}
+.hito .f img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.hito.v .f img{transform:scale(1.04)}
+@media(min-width:760px){.hito{grid-template-columns:1fr 1fr;align-items:center;gap:4rem}.hito:nth-child(even) .f{order:-1;justify-self:end}}
+/* galeria */
+#galeria{background:linear-gradient(var(--crema),var(--rosa) 35%,#8a3a4a);padding:10vh 0 12vh;color:#2b1218}
+.carr{display:flex;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.5rem 1.5rem 2.5rem;scrollbar-width:none}
+.carr::-webkit-scrollbar{display:none}
+.pol{flex:0 0 min(72vw,290px);scroll-snap-align:center;background:var(--perla);padding:12px 12px 52px;position:relative;box-shadow:0 18px 40px #2b121855;transition:transform .4s;text-align:left}
+.pol:nth-child(odd){transform:rotate(-2.5deg)}.pol:nth-child(even){transform:rotate(2deg) translateY(14px)}
+.pol:hover{transform:rotate(0) scale(1.03)}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover;cursor:zoom-in}
+.pol p{position:absolute;bottom:12px;left:14px;right:14px;font:1.25rem var(--mano);color:#3b1a22}
+#lb{position:fixed;inset:0;z-index:85;background:#0b0407ee;display:none;place-items:center;padding:1rem}
+#lb.on{display:grid}
+#lb img{max-height:82vh;max-width:94vw;object-fit:contain;box-shadow:0 20px 80px #000}
+#lb p{position:absolute;bottom:1.5rem;font:1.5rem var(--mano);color:var(--champ);text-align:center;width:100%}
+#lb button{position:absolute;color:#fff;font-size:2.2rem;width:56px;height:56px}
+#lbx{top:.6rem;right:.6rem}#lbp{left:.3rem;top:50%}#lbn{right:.3rem;top:50%}
+/* celular */
+#celu{background:linear-gradient(#8a3a4a,var(--noche) 30%);padding:10vh 0 14vh;text-align:center;perspective:1400px}
+.cel{width:min(84vw,310px);height:min(76svh,630px);margin:0 auto;border-radius:46px;background:linear-gradient(145deg,#3a3034,#0d0709);padding:10px;box-shadow:0 40px 90px #000a,inset 0 0 0 2px #ffffff30,inset 0 0 10px #fff4;transform:rotateY(-22deg) rotateX(8deg);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .cel.v{transform:none}
-.pant{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:linear-gradient(160deg,#6b1a30,#14090d);color:var(--crema);text-align:left}
-.pant::before{content:"";position:absolute;top:9px;left:50%;width:84px;height:22px;transform:translateX(-50%);background:#000;border-radius:99px;z-index:5}
-.home{position:absolute;inset:0;padding:64px 20px 20px;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:min-content;gap:22px 8px;align-content:start}
-.home .hora{grid-column:1/-1;text-align:center;font-family:var(--serif);font-size:2.4rem}
+.pant{position:relative;height:100%;border-radius:37px;overflow:hidden;background:linear-gradient(160deg,#7a2038,#1b0a10 70%);color:var(--crema);text-align:left}
+.pant::before{content:'';position:absolute;top:9px;left:50%;width:84px;height:23px;transform:translateX(-50%);background:#000;border-radius:99px;z-index:6}
+.home{position:absolute;inset:0;padding:70px 18px 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px 6px;align-content:start}
+.hora{grid-column:1/-1;text-align:center;font:500 3.6rem/1 var(--serif)}
+.fecha{grid-column:1/-1;text-align:center;margin-top:-1rem;font-size:.8rem;opacity:.8}
 .ico{display:grid;gap:6px;justify-items:center;font-size:.72rem}
-.ico i{width:58px;height:58px;border-radius:15px;display:grid;place-items:center;font-style:normal;font-size:1.5rem;background:var(--c);box-shadow:0 6px 14px #0006;transition:transform .2s}
-.ico:active i{transform:scale(.9)}
-.app{position:absolute;inset:0;background:var(--perla);color:#2b1218;padding:54px 14px 70px;overflow:auto;transform:scale(.3);opacity:0;pointer-events:none;border-radius:34px;transition:.45s cubic-bezier(.2,.8,.2,1);transform-origin:var(--ox,50%) var(--oy,50%)}
+.ico i{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-style:normal;font-size:1.5rem;background:var(--c);box-shadow:0 6px 14px #0006,inset 0 1px 0 #fff5;transition:transform .15s}
+.ico:active i{transform:scale(.88)}
+.app{position:absolute;inset:0;background:var(--perla);color:#2b1218;padding:56px 14px 64px;overflow:auto;transform:scale(.2);opacity:0;pointer-events:none;border-radius:37px;transition:.4s cubic-bezier(.2,.8,.2,1);transform-origin:var(--ox,50%) var(--oy,50%)}
 .app.on{transform:none;opacity:1;pointer-events:auto}
-.app h4{font-family:var(--serif);font-weight:500;font-size:1.3rem;margin-bottom:.8rem}
-.volver{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);width:110px;height:5px;border-radius:9px;background:#2b1218;z-index:9;opacity:0;pointer-events:none}
-.pant.abierta .volver{opacity:.8;pointer-events:auto;padding:12px 0;background-clip:content-box}
-.burb{max-width:80%;padding:.55rem .85rem;border-radius:18px;margin:.4rem 0;font-size:.9rem;opacity:0;transform:translateY(8px) scale(.96);transition:.4s}
+.app h4{font:600 1.8rem var(--serif);margin-bottom:.8rem}
+.volver{position:absolute;bottom:0;left:0;right:0;height:38px;z-index:9;display:none;place-items:center}
+.volver::after{content:'';width:110px;height:5px;border-radius:9px;background:#2b1218}
+.pant.abierta .volver{display:grid}
+.burb{max-width:80%;padding:.55rem .9rem;border-radius:18px;margin:.4rem 0;font-size:.92rem;opacity:0;transform:translateY(8px) scale(.96);transition:.35s}
 .burb.v{opacity:1;transform:none}
 .burb.ella{background:#eadad6;border-bottom-left-radius:4px}
 .burb.yo{background:var(--bordo);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
-.nota{background:#fff3c9;padding:.8rem;border-radius:6px;margin-bottom:.7rem;font-size:.9rem;box-shadow:0 2px 6px #0002}
-.ayuda{margin-top:1.4rem;font-size:.85rem;opacity:.7}
-/* Cámara */
-#camara{background:#1c0d12;text-align:center}
-.camara{width:min(84vw,330px);margin:0 auto;position:relative;height:210px}
-.cuerpo{position:absolute;bottom:0;inset-inline:0;height:170px;border-radius:22px;background:linear-gradient(#f3e6d8 0 28%,#2a1a1e 28%);box-shadow:0 30px 60px #000a,inset 0 2px 0 #fff9}
-.lente{position:absolute;left:50%;bottom:28px;width:112px;height:112px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#5b6aa0 0 8%,#1a1f33 30%,#07080f 70%);box-shadow:0 0 0 9px #3a2a2e,0 0 0 12px #8a7a6e,0 8px 18px #000}
-.lente::after{content:"";position:absolute;inset:34%;border-radius:50%;background:#000;opacity:0;transition:opacity .08s}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:5px}.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.nota{background:#fff3c9;padding:.8rem;border-radius:6px;margin-bottom:.7rem;font:1.2rem/1.45 var(--mano);box-shadow:0 2px 6px #0002}
+.ayuda{margin-top:1.6rem;font-size:.9rem;opacity:.7}
+/* camara */
+#camara{background:#1c0d12;padding:10vh 0 12vh;text-align:center}
+.camara{width:min(84vw,330px);margin:0 auto;position:relative;height:215px}
+.cuerpo{position:absolute;bottom:0;inset-inline:0;height:172px;border-radius:22px;background:linear-gradient(#f3e6d8 0 28%,#2a1a1e 28%);box-shadow:0 30px 60px #000a,inset 0 2px 0 #fff9}
+.lente{position:absolute;left:50%;bottom:28px;width:112px;height:112px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#7b8ac0 0 6%,#1a1f33 30%,#07080f 70%);box-shadow:0 0 0 9px #3a2a2e,0 0 0 12px #8a7a6e,0 8px 18px #000}
+.lente::after{content:'';position:absolute;inset:34%;border-radius:50%;background:#000;opacity:0;transition:opacity .08s}
 .camara.click .lente::after{opacity:1}
 .flash{position:absolute;right:20px;top:42px;width:34px;height:20px;border-radius:4px;background:#fff8e0;box-shadow:0 0 0 3px #3a2a2e}
-#disp{position:absolute;right:22px;top:12px;width:44px;height:44px;border-radius:50%;background:var(--bordo);box-shadow:0 4px 0 #2a0a14;z-index:3}
+#disp{position:absolute;right:22px;top:10px;width:44px;height:44px;border-radius:50%;background:var(--bordo);box-shadow:0 4px 0 #2a0a14;z-index:3}
 #disp:active{transform:translateY(3px);box-shadow:0 1px 0 #2a0a14}
-.pola{width:min(62vw,240px);margin:-30px auto 0;background:var(--perla);padding:12px 12px 46px;color:#3b1a22;box-shadow:0 20px 50px #000a;transform:translateY(-60px) rotate(-3deg);opacity:0;position:relative;z-index:-1;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),opacity .6s}
-.pola.sale{transform:translateY(0) rotate(-3deg);opacity:1;z-index:2}
+.pola{width:min(62vw,240px);margin:-30px auto 0;background:var(--perla);padding:12px 12px 48px;color:#3b1a22;box-shadow:0 20px 50px #000a;transform:translateY(-70px) rotate(-3deg);opacity:0;position:relative;z-index:-1;transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.pola.sale{transform:rotate(-3deg);opacity:1;z-index:2}
 .pola .im{aspect-ratio:1;overflow:hidden;background:#222}
-.pola img{width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.2) sepia(1);transition:filter 5s ease-out}
+.pola img{width:100%;height:100%;object-fit:cover;filter:blur(16px) brightness(.2) sepia(1);transition:filter 3.5s ease-out}
 .pola.rev img{filter:none}
-.pola p{position:absolute;bottom:10px;left:0;right:0;font-family:var(--serif);font-style:italic;font-size:.95rem}
-#flashFull{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:70;transition:opacity .5s}
+.pola p{position:absolute;bottom:10px;left:0;right:0;font:1.3rem var(--mano)}
+#flashFull{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:88;transition:opacity .5s}
 #flashFull.on{opacity:.9;transition:none}
-/* Carta */
-#carta{background:var(--noche);min-height:100svh;display:grid;place-items:center;text-align:center;transition:background 1.5s}
+/* carta */
+#carta{background:var(--noche);min-height:100svh;display:grid;place-items:center;text-align:center;padding:10vh 0;transition:background 1.2s}
 #carta.leyendo{background:#2a0a14}
-.sobre{width:min(86vw,360px);aspect-ratio:3/2;margin:0 auto;position:relative;cursor:pointer;background:none}
-.sobre .tras,.sobre .frente{position:absolute;inset:0;border-radius:6px}
-.sobre .tras{background:#c99ca0}
-.sobre .frente{background:linear-gradient(135deg,transparent 50%,#e6bfc0 50%) , linear-gradient(225deg,transparent 50%,#dcaeb0 50%);display:grid;place-items:end center;padding-bottom:12%;font-family:var(--serif);font-style:italic;color:var(--bordo);z-index:3;box-shadow:0 20px 50px #000a;transition:opacity .6s}
-.solapa{position:absolute;top:0;left:0;right:0;height:55%;background:#e9c6c6;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s,z-index 0s .4s;z-index:4}
+.sobre{width:min(86vw,360px);aspect-ratio:3/2;margin:0 auto;position:relative;cursor:pointer}
+.sobre>*{position:absolute;inset:0;border-radius:6px}
+.tras{background:#c99ca0}
+.frente{background:linear-gradient(135deg,transparent 50%,#e6bfc0 50%),linear-gradient(225deg,transparent 50%,#dcaeb0 50%);display:grid;place-items:end center;padding-bottom:12%;font:1.7rem var(--mano);color:var(--bordo);z-index:3;box-shadow:0 20px 50px #000a;transition:opacity .5s}
+.solapa{bottom:auto;height:55%;background:#e9c6c6;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s,z-index 0s .35s;z-index:4;border-radius:0}
 .sobre.abre .solapa{transform:rotateX(180deg);z-index:1}
 .sobre.abre .frente{opacity:0;pointer-events:none}
-.sobre.abre{animation:baja 1s .5s forwards}
+.sobre.abre{animation:baja .9s .4s forwards}
 @keyframes baja{to{transform:translateY(60vh);opacity:0}}
-.hoja{display:none;max-width:560px;margin:0 auto;background:var(--perla);color:#3b1a22;text-align:left;padding:2.2rem 1.8rem;border-radius:4px;font-family:var(--serif);font-size:1.15rem;line-height:1.85;box-shadow:0 30px 80px #000a;opacity:0;transition:opacity 2s}
-.hoja.on{display:block}.hoja.v{opacity:1}
-.hoja p{margin-bottom:1.1rem}
-/* Final */
+.sobre-t{margin-top:1.4rem;font:1.5rem var(--mano);color:var(--champ)}
+.hoja{display:none;max-width:580px;margin:0 auto;background:var(--perla);color:#3b1a22;text-align:left;padding:2.4rem 1.8rem;border-radius:3px;font:500 1.45rem/1.7 var(--serif);box-shadow:0 30px 80px #000a;opacity:0;transition:opacity 1.5s}
+.hoja.on{display:block}.hoja.v{opacity:1}.hoja p{margin-bottom:1.1rem}
+/* final */
 #final{min-height:100svh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at center,#3a0f1d,var(--noche) 75%);overflow:hidden}
 #fx{position:absolute;inset:0;width:100%;height:100%}
-#final .wrap{position:relative;display:grid;gap:1.4rem;justify-items:center}
-.linea{font-family:var(--serif);font-size:clamp(1.6rem,5.5vw,3.2rem);font-weight:300;opacity:0;filter:blur(10px);transition:opacity 2s,filter 2s;position:absolute;max-width:92vw}
+#final .wrap{position:relative;display:grid;gap:1.6rem;justify-items:center}
+.cuadro{height:min(50vh,400px);width:100%;min-height:240px;position:relative}
+.linea{position:absolute;inset:0;display:grid;place-items:center;font:500 clamp(2.4rem,8vw,4.6rem)/1.08 var(--serif);opacity:0;filter:blur(8px);transition:opacity 1.2s,filter 1.2s;padding:0 .5rem}
 .linea.on{opacity:1;filter:none}
-.linea.fin{font-style:italic;color:var(--champ)}
-.cuadro{height:min(52vh,420px);width:100%;min-height:260px}
-footer{background:#0b0407;text-align:center;padding:3rem 1.5rem calc(3rem + env(safe-area-inset-bottom));font-size:.9rem;color:var(--rosa)}
-footer p+p{margin-top:.4rem;opacity:.8}
-footer small{display:block;margin-top:1.4rem;opacity:.5}
-footer a{color:inherit}
-#arriba{position:fixed;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;background:#14090dcc;border:1px solid var(--champ);color:var(--champ);z-index:40;opacity:0;pointer-events:none;transition:.4s}
+.linea.fin{font:clamp(3rem,11vw,6rem) var(--mano);color:var(--champ)}
+footer{background:#0b0407;text-align:center;padding:3rem 1.5rem calc(3rem + env(safe-area-inset-bottom));font-size:.95rem;color:var(--rosa)}
+footer p+p{margin-top:.4rem;opacity:.8}footer small{display:block;margin-top:1.4rem;opacity:.5}footer a{color:inherit}
+#arriba{position:fixed;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;background:#14090dcc;border:1px solid var(--champ);color:var(--champ);z-index:40;opacity:0;pointer-events:none;transition:.3s}
 #arriba.on{opacity:1;pointer-events:auto}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.cel{transform:none}.hito{opacity:1;transform:none}}
-</style>
-</head>
+</style></head>
 <body>
 <div id="prog"></div><div id="flashFull"></div>
-
-<div id="intro" role="dialog" aria-label="Introducción">
-  <p id="i1">Hay historias que no se planean...</p>
-  <p id="i2">Pero que terminan convirtiéndose en nuestras favoritas.</p>
-  <p id="i3" class="big">Diego &amp; Amy<small>9 meses de nosotros.</small></p>
-  <button id="entrar" class="btn">Entrá a nuestra historia</button>
+<div id="intro">
+  <div class="t" id="i1">Nadie lo planeó.</div>
+  <div class="t" id="i2"><b>Diego &amp; Amy</b><span>9 meses</span></div>
+  <button id="entrar" class="btn">Entrar</button>
 </div>
-
 <main id="main">
-<section id="hero">
+<section id="hero"><div class="bg" id="bgHero"></div>
   <div class="wrap">
-    <div class="foto-hero" id="fh"><img id="imgHero" alt="Diego y Amy"></div>
-    <p class="nombres">DIEGO &amp; AMY</p>
-    <h1>Nueve meses. Miles de momentos. Una sola historia.<em>La nuestra.</em></h1>
-    <div id="contador" aria-live="off"></div>
+    <p class="nombres">Diego &amp; Amy</p>
+    <h1>9 meses<br><em>juntos.</em></h1>
     <p id="fraseHero"></p>
-    <div class="scroll" aria-hidden="true"></div>
-  </div>
+    <div id="contador"></div>
+  </div><div class="scroll"></div>
 </section>
-
-<section id="historia"><div class="wrap">
-  <h2>Los capítulos de nuestra película</h2>
-  <div id="hitos"></div>
-</div></section>
-
+<section id="historia"><div class="wrap"><h2 class="t2">Cómo empezó todo</h2><div id="hitos"></div></div></section>
+<section id="galeria"><div class="wrap"><h2 class="t2" style="color:#fff">Nuestras fotos</h2></div><div class="carr" id="carr"></div></section>
 <section id="celu"><div class="wrap">
-  <h2>Nuestro celular</h2>
+  <h2 class="t2">Mirá mi celu</h2>
   <div class="cel" id="cel"><div class="pant" id="pant">
-    <div class="home" id="home"><div class="hora" id="hora">9:41</div></div>
+    <div class="home" id="home"><div class="hora" id="hora"></div><div class="fecha">Para vos</div></div>
     <div class="volver" id="volver" role="button" tabindex="0" aria-label="Volver al inicio"></div>
   </div></div>
   <p class="ayuda">Tocá las apps. Para volver, tocá la barrita de abajo.</p>
 </div></section>
-
 <section id="camara"><div class="wrap">
-  <h2>Recuerdos capturados</h2>
+  <h2 class="t2">Sacame una foto</h2>
   <div class="camara" id="cam"><div class="cuerpo"></div><div class="flash"></div><div class="lente"></div><button id="disp" aria-label="Sacar foto"></button></div>
   <div class="pola" id="pola"><div class="im"><img id="polaImg" alt=""></div><p id="polaTxt"></p></div>
-  <p class="ayuda" style="color:var(--rosa)">Apretá el botón rojo, una y otra vez.</p>
+  <p class="ayuda" style="color:var(--rosa)">Apretá el botón rojo. Cada foto es distinta.</p>
 </div></section>
-
 <section id="carta"><div class="wrap">
-  <div class="sobre" id="sobre" role="button" tabindex="0" aria-label="Abrir la carta">
-    <div class="tras"></div><div class="solapa"></div><div class="frente">Para Amy, con todo mi amor.</div>
-  </div>
+  <div class="sobre" id="sobre" role="button" tabindex="0" aria-label="Abrir la carta"><div class="tras"></div><div class="solapa"></div><div class="frente">Para Amy</div></div>
+  <p class="sobre-t" id="sobreT">Abrila cuando quieras.</p>
   <article class="hoja" id="hoja"></article>
 </div></section>
-
-<section id="final">
-  <canvas id="fx"></canvas>
-  <div class="wrap">
-    <div class="cuadro">
-      <p class="linea" id="l1">Y si pudiera volver al principio...</p>
-      <p class="linea" id="l2">Te volvería a elegir a vos.</p>
-      <p class="linea" id="l3">Felices 9 meses, Amy.</p>
-      <p class="linea fin" id="l4">Te amo. — Diego</p>
-    </div>
-    <button class="btn" id="reiniciar">Volver a vivir nuestra historia</button>
-  </div>
+<section id="final"><canvas id="fx"></canvas>
+  <div class="wrap"><div class="cuadro">
+    <p class="linea" id="l1">Si volviera al principio...</p>
+    <p class="linea" id="l2">te elegiría de nuevo.</p>
+    <p class="linea" id="l3">Feliz 9 meses, Amy.</p>
+    <p class="linea fin" id="l4">Te amo. — Diego</p>
+  </div><button class="btn" id="reiniciar">Volver a empezar</button></div>
 </section>
-
-<footer>
-  <p>Hecho con amor, para Amy. ❤️</p>
-  <p>Diego &amp; Amy — Nuestra historia continúa.</p>
-  <small>Diseñado y desarrollado por <a href="https://paginazweb.vercel.app/" target="_blank" rel="noopener">Paginaz</a></small>
-</footer>
+<footer><p>Hecho con amor, para Amy. ❤️</p><p>Diego &amp; Amy — Nuestra historia continúa.</p>
+<small>Diseñado y desarrollado por <a href="https://paginazweb.vercel.app/" target="_blank" rel="noopener">Paginaz</a></small></footer>
 </main>
+<div id="lb"><button id="lbx" aria-label="Cerrar">×</button><button id="lbp" aria-label="Anterior">‹</button><img id="lbi" alt=""><button id="lbn" aria-label="Siguiente">›</button><p id="lbt"></p></div>
 <button id="arriba" aria-label="Volver arriba">↑</button>
-
 <script>
-/* =====================================================
-   MEMORIA — TODO LO QUE TENÉS QUE EDITAR ESTÁ ACÁ
-   Fotos: pegá data:image/webp;base64,... o una URL en "foto".
-   Si "foto" está vacío se muestra un marco de relleno.
-   ===================================================== */
-const MEMORIA = {
-  fechaInicio: "",            // "AAAA-MM-DD" — la fecha en que se pusieron de novios (ej: "2026-03-08")
-  fraseHero: "COMPLETAR: una frase corta tuya.",
-  fotoHero: "",
-  hitos: [
-    {fecha:"COMPLETAR fecha", titulo:"El día que nos conocimos", texto:"COMPLETAR: tu recuerdo.", foto:""},
-    {fecha:"COMPLETAR fecha", titulo:"Nuestra primera conversación", texto:"COMPLETAR", foto:""},
-    {fecha:"COMPLETAR fecha", titulo:"Nuestra primera salida", texto:"COMPLETAR", foto:""},
-    {fecha:"COMPLETAR fecha", titulo:"Nuestro primer beso", texto:"COMPLETAR", foto:""},
-    {fecha:"COMPLETAR fecha", titulo:"El día que nos pusimos de novios", texto:"COMPLETAR", foto:""},
-    {fecha:"COMPLETAR fecha", titulo:"Nuestros 9 meses", texto:"COMPLETAR", foto:""}
-  ],
-  mensajes: [                 // quien: "yo" (Diego) o "ella" (Amy)
-    {quien:"ella", t:"COMPLETAR: mensaje real"},
-    {quien:"yo", t:"COMPLETAR: mensaje real"},
-    {quien:"ella", t:"COMPLETAR: mensaje real"}
-  ],
-  galeria: ["","","","","",""],   // fotos para la app Galería
-  notas: ["COMPLETAR: una frase o carta corta.", "COMPLETAR: otra nota."],
-  camara: [                   // recuerdos que salen al apretar el botón
-    {foto:"", texto:"COMPLETAR fecha o frase"},
-    {foto:"", texto:"COMPLETAR fecha o frase"},
-    {foto:"", texto:"COMPLETAR fecha o frase"}
-  ],
-  carta: [                    // un string por párrafo
-    "COMPLETAR: tu carta, párrafo 1.",
-    "COMPLETAR: párrafo 2."
-  ]
+/* ===== MEMORIA: todo lo que tenés que completar está acá =====
+   foto: pegá "data:image/webp;base64,..." o una URL. Vacío = marco de relleno. */
+const MEMORIA={
+  fechaInicio:"",   // "AAAA-MM-DD" (ej: "2026-03-08")
+  fraseHero:"COMPLETAR: una frase tuya, corta.",
+  fotoHero:"",
+  hitos:[
+    {fecha:"COMPLETAR fecha",titulo:"El día que nos conocimos",texto:"COMPLETAR",foto:""},
+    {fecha:"COMPLETAR fecha",titulo:"La primera charla",texto:"COMPLETAR",foto:""},
+    {fecha:"COMPLETAR fecha",titulo:"La primera salida",texto:"COMPLETAR",foto:""},
+    {fecha:"COMPLETAR fecha",titulo:"El primer beso",texto:"COMPLETAR",foto:""},
+    {fecha:"COMPLETAR fecha",titulo:"Cuando nos pusimos de novios",texto:"COMPLETAR",foto:""},
+    {fecha:"COMPLETAR fecha",titulo:"Hoy, 9 meses",texto:"COMPLETAR",foto:""}],
+  fotos:[{foto:"",pie:"COMPLETAR"},{foto:"",pie:"COMPLETAR"},{foto:"",pie:"COMPLETAR"},{foto:"",pie:"COMPLETAR"},{foto:"",pie:"COMPLETAR"},{foto:"",pie:"COMPLETAR"}],
+  mensajes:[{quien:"ella",t:"COMPLETAR: mensaje real"},{quien:"yo",t:"COMPLETAR: mensaje real"},{quien:"ella",t:"COMPLETAR: mensaje real"}],
+  notas:["COMPLETAR: una frase o nota corta.","COMPLETAR: otra nota."],
+  camara:[{foto:"",texto:"COMPLETAR"},{foto:"",texto:"COMPLETAR"},{foto:"",texto:"COMPLETAR"}],
+  carta:["COMPLETAR: tu carta, párrafo 1.","COMPLETAR: párrafo 2."]
 };
-
-/* ---------- utilidades ---------- */
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const PH=(i,t)=>{const c=[['#5a1226','#d9a9a8'],['#8a3a4a','#f3e6d8'],['#2a0a14','#d8bf93'],['#d9a9a8','#5a1226']][i%4];
-  return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient></defs><rect width="600" height="600" fill="url(#g)"/><text x="300" y="310" font-size="30" fill="#fff" fill-opacity=".7" text-anchor="middle" font-family="Georgia" font-style="italic">${t||'tu foto acá'}</text></svg>`)};
-const foto=(f,i)=>f||PH(i);
 const wait=ms=>new Promise(r=>setTimeout(r,RM?0:ms));
-
-/* ---------- intro ---------- */
-(async()=>{
-  const ids=['i1','i2','i3'];
-  await wait(800);
-  for(const id of ids){const e=$('#'+id);e.classList.add('on');await wait(id==='i3'?1800:3200);if(id!=='i3'){e.classList.remove('on');await wait(1400)}}
-  $('#entrar').classList.add('on');
-})();
-$('#entrar').onclick=()=>{$('#intro').classList.add('fuera');$('#main').classList.add('on');scrollTo(0,0);startCount();setTimeout(()=>$('#intro').style.display='none',1500)};
-
-/* ---------- hero ---------- */
-$('#imgHero').src=foto(MEMORIA.fotoHero,0);
+const PH=(i,t)=>{const c=[['#5a1226','#d9a9a8'],['#8a3a4a','#f3e6d8'],['#2a0a14','#d8bf93'],['#d9a9a8','#5a1226']][i%4];
+ return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient></defs><rect width="600" height="750" fill="url(#g)"/><text x="300" y="380" font-size="30" fill="#fff" fill-opacity=".7" text-anchor="middle" font-family="Georgia" font-style="italic">${t||'tu foto acá'}</text></svg>`)};
+const F=(f,i)=>f||PH(i);
+/* intro (corta: ~3.5s, y se saltea tocando) */
+let introOk=false;
+function mostrarBoton(){if(introOk)return;introOk=true;$('#i1').classList.remove('on');$('#i2').classList.add('on');$('#entrar').classList.add('on')}
+(async()=>{await wait(250);$('#i1').classList.add('on');await wait(1700);mostrarBoton()})();
+$('#intro').onclick=e=>{if(e.target.id==='entrar')return;mostrarBoton()};
+$('#entrar').onclick=()=>{$('#intro').classList.add('fuera');$('#main').classList.add('on');scrollTo(0,0);cuenta();setTimeout(()=>$('#intro').style.display='none',900)};
+/* hero */
+$('#bgHero').style.backgroundImage=`url("${F(MEMORIA.fotoHero,0)}")`;
 $('#fraseHero').textContent=MEMORIA.fraseHero;
-let cuenta;
-function startCount(){
-  const el=$('#contador');
-  if(!MEMORIA.fechaInicio){el.innerHTML='<span>Falta cargar la fecha de inicio en MEMORIA.fechaInicio</span>';return}
-  const d0=new Date(MEMORIA.fechaInicio+'T00:00:00');
-  const tick=()=>{let s=Math.max(0,Math.floor((Date.now()-d0)/1000));
-    const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;
-    el.innerHTML=[[d,'días'],[h,'horas'],[m,'min'],[x,'seg']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')};
-  tick();clearInterval(cuenta);cuenta=setInterval(tick,1000);
-}
-if(matchMedia('(pointer:fine)').matches&&!RM){addEventListener('mousemove',e=>{const x=(e.clientX/innerWidth-.5)*14,y=(e.clientY/innerHeight-.5)*-14;$('#fh').style.transform=`perspective(800px) rotateY(${x}deg) rotateX(${y}deg)`})}
-else addEventListener('scroll',()=>{if(!RM)$('#fh').style.transform=`translateY(${scrollY*.12}px)`},{passive:true});
-
-/* ---------- timeline ---------- */
-$('#hitos').innerHTML=MEMORIA.hitos.map((h,i)=>`<div class="hito"><div><time>${h.fecha}</time><h3>${h.titulo}</h3><p>${h.texto}</p></div><div class="f"><img loading="lazy" alt="${h.titulo}" src="${foto(h.foto,i+1)}"></div></div>`).join('');
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.25});
+let iv;function cuenta(){const el=$('#contador');
+ if(!MEMORIA.fechaInicio){el.innerHTML='<span>Falta cargar fechaInicio en MEMORIA</span>';return}
+ const d0=new Date(MEMORIA.fechaInicio+'T00:00:00');
+ const tick=()=>{const s=Math.max(0,Math.floor((Date.now()-d0)/1000));
+  el.innerHTML=[[Math.floor(s/86400),'días'],[Math.floor(s%86400/3600),'horas'],[Math.floor(s%3600/60),'min'],[s%60,'seg']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')};
+ tick();clearInterval(iv);iv=setInterval(tick,1000)}
+/* historia */
+$('#hitos').innerHTML=MEMORIA.hitos.map((h,i)=>`<div class="hito"><div><time>${h.fecha}</time><h3>${h.titulo}</h3><p>${h.texto}</p></div><div class="f"><img loading="lazy" alt="${h.titulo}" src="${F(h.foto,i+1)}"></div></div>`).join('');
+/* galería + visor */
+$('#carr').innerHTML=MEMORIA.fotos.map((f,i)=>`<figure class="pol"><img loading="lazy" data-i="${i}" alt="${f.pie}" src="${F(f.foto,i)}"><p>${f.pie}</p></figure>`).join('');
+let li=0;const lb=$('#lb');
+function ver(i){li=(i+MEMORIA.fotos.length)%MEMORIA.fotos.length;const f=MEMORIA.fotos[li];$('#lbi').src=F(f.foto,li);$('#lbt').textContent=f.pie;lb.classList.add('on')}
+$('#carr').onclick=e=>{if(e.target.dataset.i!==undefined)ver(+e.target.dataset.i)};
+$('#lbx').onclick=()=>lb.classList.remove('on');$('#lbp').onclick=()=>ver(li-1);$('#lbn').onclick=()=>ver(li+1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')ver(li-1);if(e.key==='ArrowRight')ver(li+1)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.2});
 $$('.hito,.cel').forEach(e=>io.observe(e));
-
-/* ---------- celular ---------- */
-const apps=[
- {id:'msj',n:'Mensajes',i:'💬',c:'#3aa76d'},{id:'gal',n:'Galería',i:'🌸',c:'#d9a9a8'},{id:'cal',n:'Calendario',i:'📅',c:'#c0392b'},
- {id:'not',n:'Notas',i:'📝',c:'#e0b84a'},{id:'mus',n:'Música',i:'🎵',c:'#5a1226'}];
+/* celular */
+const apps=[{id:'msj',n:'Mensajes',i:'💬',c:'#3aa76d'},{id:'gal',n:'Fotos',i:'🌸',c:'#d9a9a8'},{id:'cal',n:'Calendario',i:'📅',c:'#c0392b'},{id:'not',n:'Notas',i:'📝',c:'#e0b84a'},{id:'mus',n:'Música',i:'🎵',c:'#5a1226'}];
 const home=$('#home'),pant=$('#pant');
 apps.forEach(a=>{const b=document.createElement('button');b.className='ico';b.innerHTML=`<i style="--c:${a.c}">${a.i}</i>${a.n}`;b.onclick=()=>abrir(a.id,b);home.appendChild(b)});
-const cont={
- msj:()=>'<h4>Amy 🤍</h4>'+MEMORIA.mensajes.map(m=>`<div class="burb ${m.quien}">${m.t}</div>`).join(''),
- gal:()=>'<h4>Nuestras fotos</h4><div class="gal">'+MEMORIA.galeria.map((f,i)=>`<img loading="lazy" alt="Foto ${i+1}" src="${foto(f,i)}">`).join('')+'</div>',
- cal:()=>'<h4>Fechas importantes</h4><div class="nota">COMPLETAR: fecha + qué pasó ese día.</div>',
+const cont={msj:()=>'<h4>Amy 🤍</h4>'+MEMORIA.mensajes.map(m=>`<div class="burb ${m.quien}">${m.t}</div>`).join(''),
+ gal:()=>'<h4>Fotos</h4><div class="gal">'+MEMORIA.fotos.map((f,i)=>`<img loading="lazy" alt="${f.pie}" src="${F(f.foto,i)}">`).join('')+'</div>',
+ cal:()=>'<h4>Fechas</h4><div class="nota">COMPLETAR: fecha + qué pasó ese día.</div>',
  not:()=>'<h4>Notas</h4>'+MEMORIA.notas.map(n=>`<div class="nota">${n}</div>`).join(''),
- mus:()=>'<h4>Nuestra música</h4><div class="nota">COMPLETAR: canción — artista (+ link a Spotify).</div>'};
+ mus:()=>'<h4>Música</h4><div class="nota">COMPLETAR: canción — artista (+ link de Spotify).</div>'};
 apps.forEach(a=>{const d=document.createElement('div');d.className='app';d.id='app-'+a.id;d.innerHTML=cont[a.id]();pant.appendChild(d)});
 function abrir(id,b){const r=b.getBoundingClientRect(),p=pant.getBoundingClientRect(),el=$('#app-'+id);
-  el.style.setProperty('--ox',(r.left+r.width/2-p.left)+'px');el.style.setProperty('--oy',(r.top+r.height/2-p.top)+'px');
-  el.classList.add('on');pant.classList.add('abierta');
-  if(id==='msj')$$('#app-msj .burb').forEach((e,i)=>setTimeout(()=>e.classList.add('v'),RM?0:500+i*900))}
+ el.style.setProperty('--ox',(r.left+r.width/2-p.left)+'px');el.style.setProperty('--oy',(r.top+r.height/2-p.top)+'px');
+ el.classList.add('on');pant.classList.add('abierta');
+ if(id==='msj')$$('#app-msj .burb').forEach((e,i)=>setTimeout(()=>e.classList.add('v'),RM?0:400+i*800))}
 function cerrar(){$$('.app.on').forEach(e=>e.classList.remove('on'));pant.classList.remove('abierta');$$('#app-msj .burb').forEach(e=>e.classList.remove('v'))}
 $('#volver').onclick=cerrar;$('#volver').onkeydown=e=>{if(e.key==='Enter'||e.key===' ')cerrar()};
 const hh=()=>{const d=new Date();$('#hora').textContent=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0')};hh();setInterval(hh,30000);
-
-/* ---------- cámara ---------- */
+/* cámara */
 let ci=0,busy=false;
-$('#disp').onclick=async()=>{
-  if(busy)return;busy=true;
-  const p=$('#pola'),cam=$('#cam'),r=MEMORIA.camara[ci++%MEMORIA.camara.length];
-  p.classList.remove('sale','rev');
-  cam.classList.add('click');$('#flashFull').classList.add('on');
-  await wait(120);cam.classList.remove('click');$('#flashFull').classList.remove('on');
-  $('#polaImg').src=foto(r.foto,ci+1);$('#polaTxt').textContent=r.texto;
-  await wait(300);p.classList.add('sale');
-  await wait(1300);p.classList.add('rev');
-  await wait(1200);busy=false};
-
-/* ---------- carta ---------- */
+$('#disp').onclick=async()=>{if(busy)return;busy=true;
+ const p=$('#pola'),cam=$('#cam'),r=MEMORIA.camara[ci++%MEMORIA.camara.length];
+ p.classList.remove('sale','rev');cam.classList.add('click');$('#flashFull').classList.add('on');
+ await wait(110);cam.classList.remove('click');$('#flashFull').classList.remove('on');
+ $('#polaImg').src=F(r.foto,ci+1);$('#polaTxt').textContent=r.texto;
+ await wait(250);p.classList.add('sale');await wait(1000);p.classList.add('rev');await wait(900);busy=false};
+/* carta */
 $('#hoja').innerHTML=MEMORIA.carta.map(p=>`<p>${p}</p>`).join('');
 function abrirCarta(){const s=$('#sobre');if(s.classList.contains('abre'))return;
-  s.classList.add('abre');$('#carta').classList.add('leyendo');
-  setTimeout(()=>{s.style.display='none';const h=$('#hoja');h.classList.add('on');requestAnimationFrame(()=>requestAnimationFrame(()=>h.classList.add('v')));h.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})},RM?0:1500)}
+ s.classList.add('abre');$('#sobreT').style.display='none';$('#carta').classList.add('leyendo');
+ setTimeout(()=>{s.style.display='none';const h=$('#hoja');h.classList.add('on');requestAnimationFrame(()=>requestAnimationFrame(()=>h.classList.add('v')));h.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})},RM?0:1300)}
 $('#sobre').onclick=abrirCarta;$('#sobre').onkeydown=e=>{if(e.key==='Enter'||e.key===' ')abrirCarta()};
-
-/* ---------- final ---------- */
-const fx=$('#fx'),cx=fx.getContext('2d');let P=[],run=false;
-function dims(){fx.width=fx.offsetWidth*devicePixelRatio;fx.height=fx.offsetHeight*devicePixelRatio}
+/* final */
+const fx=$('#fx'),cx=fx.getContext('2d');let P=[],run=false,visto=false;
 function anim(){if(!run)return;cx.clearRect(0,0,fx.width,fx.height);
-  P.forEach(p=>{p.y-=p.v;p.x+=Math.sin((p.y+p.o)/60)*.3;if(p.y<-10){p.y=fx.height+10;p.x=Math.random()*fx.width}
-    cx.beginPath();cx.fillStyle=`rgba(232,211,168,${p.a})`;cx.arc(p.x,p.y,p.r*devicePixelRatio,0,7);cx.fill()});
-  requestAnimationFrame(anim)}
-let finalVisto=false;
+ P.forEach(p=>{p.y-=p.v;p.x+=Math.sin((p.y+p.o)/60)*.3;if(p.y<-10){p.y=fx.height+10;p.x=Math.random()*fx.width}
+  cx.beginPath();cx.fillStyle=`rgba(232,211,168,${p.a})`;cx.arc(p.x,p.y,p.r*devicePixelRatio,0,7);cx.fill()});requestAnimationFrame(anim)}
 new IntersectionObserver(async([e])=>{
-  if(e.isIntersecting&&!finalVisto){finalVisto=true;dims();
-    P=Array.from({length:RM?0:70},()=>({x:Math.random()*fx.width,y:Math.random()*fx.height,r:Math.random()*2+.6,v:Math.random()*.5+.15,a:Math.random()*.6+.2,o:Math.random()*99}));
-    run=true;anim();
-    for(const id of ['l1','l2','l3','l4']){const l=$('#'+id);l.classList.add('on');await wait(id==='l1'?3600:id==='l2'?3800:3400);if(id!=='l4')l.classList.remove('on');await wait(1500)}}
-  if(!e.isIntersecting)run=false;else if(finalVisto){run=true;anim()}
-},{threshold:.5}).observe($('#final'));
-$('#reiniciar').onclick=()=>{finalVisto=false;$$('.linea').forEach(l=>l.classList.remove('on'));cerrar();
-  $('#sobre').style.display='';$('#sobre').classList.remove('abre');$('#hoja').classList.remove('on','v');$('#carta').classList.remove('leyendo');
-  scrollTo({top:0,behavior:RM?'auto':'smooth'})};
-
-/* ---------- progreso y volver arriba ---------- */
+ if(e.isIntersecting&&!visto){visto=true;fx.width=fx.offsetWidth*devicePixelRatio;fx.height=fx.offsetHeight*devicePixelRatio;
+  P=Array.from({length:RM?0:60},()=>({x:Math.random()*fx.width,y:Math.random()*fx.height,r:Math.random()*2+.6,v:Math.random()*.5+.15,a:Math.random()*.6+.2,o:Math.random()*99}));
+  run=true;anim();
+  for(const id of['l1','l2','l3','l4']){const l=$('#'+id);l.classList.add('on');await wait(id==='l4'?0:2300);if(id!=='l4'){l.classList.remove('on');await wait(900)}}}
+ run=e.isIntersecting&&visto;if(run)anim()},{threshold:.5}).observe($('#final'));
+$('#reiniciar').onclick=()=>{visto=false;$$('.linea').forEach(l=>l.classList.remove('on'));cerrar();
+ $('#sobre').style.display='';$('#sobre').classList.remove('abre');$('#sobreT').style.display='';$('#hoja').classList.remove('on','v');$('#carta').classList.remove('leyendo');
+ scrollTo({top:0,behavior:RM?'auto':'smooth'})};
 addEventListener('scroll',()=>{const h=document.documentElement;$('#prog').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%';$('#arriba').classList.toggle('on',scrollY>innerHeight)},{passive:true});
 $('#arriba').onclick=()=>scrollTo({top:0,behavior:RM?'auto':'smooth'});
 addEventListener('error',e=>{if(e.target&&e.target.tagName==='IMG')e.target.src=PH(0,'no cargó')},true);
-</script>
-</body>
-</html>
+</script></body></html>
